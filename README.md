@@ -6,7 +6,7 @@ A Neovim colorscheme focused on simplicity and readability.
 
 ```lua
 return {
-  "pompos02/dolores.nvim",
+  "KaravellasYiannis/dolores.nvim",
 }
 ```
 

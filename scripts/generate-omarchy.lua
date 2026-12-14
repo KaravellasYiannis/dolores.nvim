@@ -120,7 +120,7 @@ for _, theme in ipairs(themes) do
     local spec = string.format([[
 return {
     {
-        "pompos02/dolores.nvim",
+        "KaravellasYiannis/dolores.nvim",
         dir = %q,
         lazy = false,
         priority = 1000,
